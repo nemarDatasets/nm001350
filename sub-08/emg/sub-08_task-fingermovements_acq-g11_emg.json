@@ -1,0 +1,29 @@
+{
+  "TaskName": "fingermovements",
+  "TaskDescription": "Four-finger metacarpal abduction across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+  "Manufacturer": "OT Bioelettronica",
+  "ManufacturersModelName": "Sessantaquattro (64-ch dorsal-hand HD-sEMG) + Thalmic Labs MYO armband (8-ch forearm sEMG) + CyberGlove II",
+  "InstitutionName": "Southeast University",
+  "InstitutionAddress": "Nanjing, China",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50.0,
+  "RecordingDuration": 180.0,
+  "RecordingType": "continuous",
+  "EMGReference": "Monopolar mode with wrist reference band (HD-sEMG) and bipolar dry electrodes (MYO forearm armband)",
+  "EMGGround": "Wrist strap",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "64-channel 5x13 flexible HD-sEMG grid (3 mm contacts, 8 mm pitch, 65 columns including patched corner spot) over right dorsal intrinsic hand muscles (1st-4th dorsal interossei and hypothenar muscles) plus 8-channel Thalmic Labs MYO dry-electrode armband around the right extrinsic forearm muscles.",
+  "SoftwareFilters": {
+    "Zero-phase 3rd-order Butterworth bandpass filter on HD-sEMG (Hu et al., 2022 Table 1)": {
+      "HighPassCutoffHz": 10.0,
+      "LowPassCutoffHz": 500.0
+    }
+  },
+  "HardwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 73,
+  "MiscChannelCount": 18,
+  "TriggerChannelCount": 0
+}

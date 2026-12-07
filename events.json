@@ -1,0 +1,60 @@
+{
+  "onset": {
+    "Description": "Trial start onset within the 180 s recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration (10.0 s per repetition)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Finger gesture (G01..G12) and tracking pace (slow or fast)",
+    "Levels": {
+      "gesture_g01_slow": "Slow-pace target-trajectory trial (10 s) for G01: Index finger single-DOF flexion and return to rest across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g01_fast": "Fast-pace target-trajectory trial (10 s) for G01: Index finger single-DOF flexion and return to rest across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g02_slow": "Slow-pace target-trajectory trial (10 s) for G02: Middle finger single-DOF flexion and return to rest across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g02_fast": "Fast-pace target-trajectory trial (10 s) for G02: Middle finger single-DOF flexion and return to rest across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g03_slow": "Slow-pace target-trajectory trial (10 s) for G03: Ring finger single-DOF flexion and return to rest across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g03_fast": "Fast-pace target-trajectory trial (10 s) for G03: Ring finger single-DOF flexion and return to rest across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g04_slow": "Slow-pace target-trajectory trial (10 s) for G04: Little finger single-DOF flexion and return to rest across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g04_fast": "Fast-pace target-trajectory trial (10 s) for G04: Little finger single-DOF flexion and return to rest across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g05_slow": "Slow-pace target-trajectory trial (10 s) for G05: Index + middle adjacent two-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g05_fast": "Fast-pace target-trajectory trial (10 s) for G05: Index + middle adjacent two-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g06_slow": "Slow-pace target-trajectory trial (10 s) for G06: Middle + ring adjacent two-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g06_fast": "Fast-pace target-trajectory trial (10 s) for G06: Middle + ring adjacent two-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g07_slow": "Slow-pace target-trajectory trial (10 s) for G07: Ring + little adjacent two-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g07_fast": "Fast-pace target-trajectory trial (10 s) for G07: Ring + little adjacent two-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g08_slow": "Slow-pace target-trajectory trial (10 s) for G08: Index + middle + ring three-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g08_fast": "Fast-pace target-trajectory trial (10 s) for G08: Index + middle + ring three-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g09_slow": "Slow-pace target-trajectory trial (10 s) for G09: Middle + ring + little three-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g09_fast": "Fast-pace target-trajectory trial (10 s) for G09: Middle + ring + little three-finger flexion across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g10_slow": "Slow-pace target-trajectory trial (10 s) for G10: Four-finger simultaneous flexion (index, middle, ring, little) across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g10_fast": "Fast-pace target-trajectory trial (10 s) for G10: Four-finger simultaneous flexion (index, middle, ring, little) across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g11_slow": "Slow-pace target-trajectory trial (10 s) for G11: Four-finger metacarpal abduction across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g11_fast": "Fast-pace target-trajectory trial (10 s) for G11: Four-finger metacarpal abduction across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g12_slow": "Slow-pace target-trajectory trial (10 s) for G12: Four-finger metacarpal adduction across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast).",
+      "gesture_g12_fast": "Fast-pace target-trajectory trial (10 s) for G12: Four-finger metacarpal adduction across 3 arm postures (P01, P02, P03) x 6 trials (3 slow, 3 fast)."
+    }
+  },
+  "arm_posture": {
+    "Description": "Maintained upper-limb posture during the 60 s session block",
+    "Levels": {
+      "P01": "Session 1: Elbow bent at 90 degrees, palm surface parallel to the ground",
+      "P02": "Session 2: Elbow bent at 90 degrees, palm surface vertical to the ground",
+      "P03": "Session 3: Elbow bent at 45 degrees, palm surface vertical to the ground"
+    }
+  },
+  "movement_pace": {
+    "Description": "Target trajectory tracking speed",
+    "Levels": {
+      "slow": "Slow finger flexion/extension trajectory (trials 1-3 of each posture block)",
+      "fast": "Fast finger flexion/extension trajectory (trials 4-6 of each posture block)"
+    }
+  },
+  "repetition": {
+    "Description": "Within-posture trial index (1..6: 1-3 slow, 4-6 fast)"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 2048 Hz"
+  }
+}

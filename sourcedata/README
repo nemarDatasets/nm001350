@@ -1,0 +1,6 @@
+# Upstream source manifest (`10.6084/m9.figshare.16786483.v1` / Figshare Collection 5670433)
+
+Source deposit creators (`Authors`): Xuhui Hu and Jianzhi Wang (`Finger Movement Recognition via High-Density Electromyography of Intrinsic and Extrinsic Hand Muscles`, `CC-BY-4.0`, anchored at `S01` https://doi.org/10.6084/m9.figshare.16786483.v1 spanning `S01..S20` inside Figshare Collection `5670433`).
+
+- Converted all `240` MATLAB matrices (`S01/G01.mat`..`S20/G12.mat`, each `368,640 x 91` at `2048 Hz` = `180.0 s`) to 24-bit BDF (`sub-01..sub-20`, `acq-g01..acq-g12`).
+- Omitted non-BIDS auxiliary files: `S01.png..S20.png` setup photographs (omitted for de-identification and binary hygiene), `S01.cal..S20.cal` CyberGlove calibration files, `Info.xls`, and `Code` validation notebooks.

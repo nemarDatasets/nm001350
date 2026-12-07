@@ -1,0 +1,11 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier mapped one-to-one from upstream S01..S20"
+  },
+  "upstream_folder": {
+    "Description": "Upstream participant folder in Figshare Collection 5670433"
+  },
+  "n_gesture_runs": {
+    "Description": "Number of finger-movement gesture recordings (G01..G12)"
+  }
+}
