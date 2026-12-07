@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Xuhui Hu": {
+      "orcid": "0000-0001-7632-3090"
+    },
+    "Jianzhi Wang": {
+      "orcid": "0000-0001-8523-0881"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.16786483.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-022-01484-2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001350",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001350",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Finger Movement Recognition via High-Density Electromyography of Intrinsic and Extrinsic Hand Muscles",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "22.50 GB (242 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Synchronized high-density surface EMG (64-channel dorsal-hand grid), 8-channel forearm MYO armband sEMG, and 15-joint CyberGlove II finger kinematics from 20 able-bodied participants. Participants performed 12 single- and multi-finger movements across three arm postures and two tracking paces. This is a BIDS-formatted derivative of the original Figshare deposit, intended for finger movement recognition research.",
+  "methods_description": "Dorsal-hand HD-sEMG was recorded with a 64-channel OT Bioelettronica Sessantaquattro grid, with 10-500 Hz zero-phase 3rd-order Butterworth bandpass filtering and interpolation of a void corner. It was synchronized at 2048 Hz with 8-channel Thalmic Labs MYO forearm sEMG, 15 CyberGlove II joint angles, and 3 forearm IMU Euler angles. Each participant completed 3 posture sessions of 6 ten-second trials.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "high-density sEMG"
+    },
+    {
+      "term": "finger movement recognition"
+    },
+    {
+      "term": "CyberGlove"
+    },
+    {
+      "term": "hand kinematics"
+    },
+    {
+      "term": "gesture recognition"
+    }
+  ],
+  "source_hash": "15e9bc05c945d1fdd7df362212ca67991092e53283cddd4b3a6c575a22cc5c1b"
+}
