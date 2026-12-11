@@ -1,14 +1,55 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Finger Movement Recognition via High-Density Electromyography of Intrinsic and Extrinsic Hand Muscles",
+  "description": "Synchronized high-density surface EMG (64-channel dorsal hand grid, stored as 65 channels including one interpolated corner spot), 8-channel forearm MYO armband sEMG, and CyberGlove II finger-joint kinematics recorded from 20 able-bodied participants. Participants performed 12 single- and multi-finger movements across three arm postures and two tracking paces. The dataset supports finger movement recognition research using intrinsic and extrinsic hand muscle activity.",
+  "methods_description": "HD-sEMG was recorded with a 5 x 13 OT Bioelettronica Sessantaquattro monopolar grid on the dorsal hand, together with a Thalmic Labs MYO armband on the right forearm, 15 CyberGlove II joint angles, and 3 forearm IMU Euler angles. In the released files all streams are provided on a common 2048 Hz time base (the MYO armband's native sampling rate is lower, so its channels were aligned to this common timeline). HD-sEMG was filtered with a zero-phase 3rd-order 10-500 Hz Butterworth bandpass. Each participant completed 3 posture sessions of 6 ten-second trials.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Xuhui Hu": {
       "orcid": "0000-0001-7632-3090"
     },
     "Jianzhi Wang": {
       "orcid": "0000-0001-8523-0881"
+    },
+    "Hu, Xuhui": {
+      "orcid": "0000-0001-7632-3090"
+    },
+    "Wang, Jianzhi": {
+      "orcid": "0000-0001-8523-0881"
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "high-density EMG"
+    },
+    {
+      "term": "finger movement recognition"
+    },
+    {
+      "term": "hand kinematics"
+    },
+    {
+      "term": "CyberGlove"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "MYO armband"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "intrinsic hand muscles"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.c.5670433.v1",
@@ -31,14 +72,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Finger Movement Recognition via High-Density Electromyography of Intrinsic and Extrinsic Hand Muscles",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "22.50 GB (242 files)"
   ],
@@ -49,29 +87,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Synchronized high-density surface EMG (64-channel dorsal-hand grid), 8-channel forearm MYO armband sEMG, and 15-joint CyberGlove II finger kinematics from 20 able-bodied participants. Participants performed 12 single- and multi-finger movements across three arm postures and two tracking paces. This is a BIDS-formatted derivative of the original Figshare deposit, intended for finger movement recognition research.",
-  "methods_description": "Dorsal-hand HD-sEMG was recorded with a 64-channel OT Bioelettronica Sessantaquattro grid, with 10-500 Hz zero-phase 3rd-order Butterworth bandpass filtering and interpolation of a void corner. It was synchronized at 2048 Hz with 8-channel Thalmic Labs MYO forearm sEMG, 15 CyberGlove II joint angles, and 3 forearm IMU Euler angles. Each participant completed 3 posture sessions of 6 ten-second trials.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "high-density sEMG"
-    },
-    {
-      "term": "finger movement recognition"
-    },
-    {
-      "term": "CyberGlove"
-    },
-    {
-      "term": "hand kinematics"
-    },
-    {
-      "term": "gesture recognition"
-    }
-  ],
-  "source_hash": "15e9bc05c945d1fdd7df362212ca67991092e53283cddd4b3a6c575a22cc5c1b"
+  "source_hash": "462b5ec442de1a7ab4b5c7ca8dcccb4902dcb307d8669f100ace377a6d853fbb"
 }
