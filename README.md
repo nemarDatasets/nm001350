@@ -4,7 +4,7 @@
 
 Synchronized high-density surface electromyography (`HD-sEMG`), forearm `MYO` armband sEMG, and `CyberGlove II` finger-joint kinematic recordings (`DatasetType: "derivative"`, 24-bit BDF `*_emg.bdf` at `2048.0 Hz`, `91` channels = `73` `EMG` in `uV` + `18` `MISC` in `deg`) from all `20` able-bodied participants (`sub-01..sub-20`, `240` recordings) performing `12` single- and multi-finger movements (`acq-g01..acq-g12` under `task-fingermovements`) across `3` arm postures (`P01..P03`) and `2` tracking paces (`slow`, `fast`) at Southeast University:
 
-- Upstream Figshare deposit creators (`dataset_description.json` `Authors`): Xuhui Hu and Jianzhi Wang, https://doi.org/10.6084/m9.figshare.16786483.v1 (`CC-BY-4.0`, `S01..S20` in Figshare Collection `5670433`)
+- Upstream Figshare deposit creators (`dataset_description.json` `Authors`): Xuhui Hu and Jianzhi Wang, https://doi.org/10.6084/m9.figshare.c.5670433.v1 (`CC-BY-4.0`, `Version: "1"`, full 20-subject Figshare Collection `5670433`)
 - Companion *Scientific Data* article authors: Xuhui Hu, Aiguo Song, Jianzhi Wang, Hong Zeng, & Wentao Wei (2022), *Scientific Data* 9:373, https://doi.org/10.1038/s41597-022-01484-2
 
 Total duration across all 240 BDF recordings is `12.00 hours` (`12.000000 h`, `180.0 s` per recording) measured from the headers.
@@ -28,5 +28,5 @@ All 20 able-bodied adult participants (S01..S20) enrolled under Ethics Committee
 
 ## Licence and ethics approvals
 
-- Licence: `CC-BY-4.0` (matching DataCite `10.6084/m9.figshare.16786483.v1`).
+- Licence: `CC-BY-4.0` (matching DataCite `10.6084/m9.figshare.c.5670433.v1`).
 - Ethics approval (from Hu et al., 2022, https://doi.org/10.1038/s41597-022-01484-2, Methods -> Participants, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "Each participant read and signed an informed consent form before proceeding with the experiments. The experimental protocol was approved by the Ethics Committee of Jiangsu Province Hospital (2020-SR-362)."
