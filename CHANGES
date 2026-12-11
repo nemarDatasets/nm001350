@@ -1,2 +1,2 @@
-1.0.0 2026-12-06
+1.0.0 2026-12-11
   - Initial BIDS conversion of all 240 synchronized 2048 Hz 91-channel dorsal-hand HD-sEMG, forearm MYO sEMG, and CyberGlove recordings across all 20 participants (sub-01..sub-20, acq-g01..acq-g12) from Figshare Collection 5670433 (10.6084/m9.figshare.16786483.v1; Hu et al., 2022, Scientific Data 10.1038/s41597-022-01484-2, CC-BY-4.0) with Table 1 microvolt calibration, verbatim Jiangsu Province Hospital 2020-SR-362 ethics approval, and 4-file derivatives/neuralreport QC.
