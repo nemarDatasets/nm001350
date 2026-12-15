@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Finger Movement Recognition via High-Density Electromyography of Intrinsic and Extrinsic Hand Muscles",
-  "description": "Synchronized high-density surface EMG (64-channel dorsal hand grid, stored as 65 channels including one interpolated corner spot), 8-channel forearm MYO armband sEMG, and CyberGlove II finger-joint kinematics recorded from 20 able-bodied participants. Participants performed 12 single- and multi-finger movements across three arm postures and two tracking paces. The dataset supports finger movement recognition research using intrinsic and extrinsic hand muscle activity.",
-  "methods_description": "HD-sEMG was recorded with a 5 x 13 OT Bioelettronica Sessantaquattro monopolar grid on the dorsal hand, together with a Thalmic Labs MYO armband on the right forearm, 15 CyberGlove II joint angles, and 3 forearm IMU Euler angles. In the released files all streams are provided on a common 2048 Hz time base (the MYO armband's native sampling rate is lower, so its channels were aligned to this common timeline). HD-sEMG was filtered with a zero-phase 3rd-order 10-500 Hz Butterworth bandpass. Each participant completed 3 posture sessions of 6 ten-second trials.",
+  "description": "Synchronized high-density surface EMG (64-channel dorsal-hand grid), 8-channel MYO armband forearm sEMG, and CyberGlove II finger-joint kinematics recorded from 20 able-bodied participants. Participants performed 12 single- and multi-finger movements across 3 arm postures and 2 tracking paces. The data support finger movement recognition research and are distributed as BIDS-formatted 24-bit BDF recordings derived from a Figshare collection.",
+  "methods_description": "HD-sEMG was recorded with a 64-channel OT Bioelettronica Sessantaquattro grid on the dorsal hand, together with a Thalmic Labs MYO armband on the right forearm, a CyberGlove II (15 joint angles) and forearm IMU Euler angles, all synchronized at 2048 Hz. Signals were filtered with a zero-phase 3rd-order 10-500 Hz Butterworth bandpass. Each participant completed 3 posture sessions of 6 ten-second trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,7 +26,30 @@
       "subject_scheme": "MeSH"
     },
     {
+      "term": "Fingers",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Hand",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Gestures",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Biomechanical Phenomena",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Forearm",
+      "subject_scheme": "MeSH"
+    },
+    {
       "term": "high-density EMG"
+    },
+    {
+      "term": "surface EMG"
     },
     {
       "term": "finger movement recognition"
@@ -39,15 +62,6 @@
     },
     {
       "term": "gesture recognition"
-    },
-    {
-      "term": "MYO armband"
-    },
-    {
-      "term": "surface EMG"
-    },
-    {
-      "term": "intrinsic hand muscles"
     }
   ],
   "related_identifiers": [
@@ -87,5 +101,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "462b5ec442de1a7ab4b5c7ca8dcccb4902dcb307d8669f100ace377a6d853fbb"
+  "source_hash": "eda0dd44842770238e0d17fbad9ca52b1b5639e31ee5dde9a43c975c1b23ae13"
 }
