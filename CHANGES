@@ -1,3 +1,6 @@
+1.0.2 2026-12-15
+  - Verified committed identifier screen (240/240 EDF/BDF recordings clean) and BIDS metadata for publication.
+
 1.0.1 2026-12-11
   - Pin 20-subject Figshare Collection SourceDatasets DOI 10.6084/m9.figshare.c.5670433.v1 (Version 1), sync creators, and preserve 1.0.0 history.
 
